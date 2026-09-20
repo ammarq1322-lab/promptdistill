@@ -1,0 +1,7 @@
+{
+  "brief": "Write a launch email for my developer tool",
+  "context": "warm tone; under 150 words; one call to action",
+  "role": "creator",
+  "contentType": "text",
+  "features": ["hierarchical", "requirements"]
+}

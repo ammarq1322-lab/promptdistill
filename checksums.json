@@ -1,0 +1,13 @@
+{
+  ".env.example": "a1d8b1bdcd8df564072a1ace10b009fd26f8cc3a1313597401a0233337e7b56e",
+  ".gitignore": "4458ce02968e615d4ca9a2db2ad5cce45299b35501677b04dca442d79b3d791c",
+  "assets/banner.png": "f6d61a8fe6e36a64e3059c4a5b52694b9099df8c89354a961d36bd87d7690a37",
+  "examples/request.json": "0fd1e1ee9393ab26b1a44f91f5f9059e9e22fa27bd159a6f6fe84809c6dca418",
+  "javascript/promptdistill.d.mts": "88b198d1dc1ab1e72aeed921c76ef20bfbb7038cad12feda523b83087337f0ea",
+  "javascript/promptdistill.mjs": "299be3d2d8554c552eb787cae23c4a8dc9329becf0afa702857956ec3cc91772",
+  "python/promptdistill.py": "1dd36499195d14db3e264449f32158541b4a3060689e69028801389a07c4cd23",
+  "README.md": "7344c9bdc6948a20d3a2c20b981bb91274c6fcaca82d87cc20d4f6b1a1abae91",
+  "tests/contract.json": "97f78d5da7bbdb42a8ebbe1abdd2e9f17f75ae900a815998e41acfa92154c3de",
+  "tests/javascript.test.mjs": "5228ee6930490a07229f4328f90570c9d56e0ea1b88b8d06c82d0fa1159e3f80",
+  "tests/test-python.py": "509c4980321f3b8ff8153da6315a8068896e80d653f13ca21de2a1d6f99d2663"
+}

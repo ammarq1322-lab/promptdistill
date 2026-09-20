@@ -1,0 +1,29 @@
+{
+  "request": {
+    "brief": "Create a product launch prompt — café ☕",
+    "context": "Warm tone; one call to action",
+    "role": "creator",
+    "contentType": "image",
+    "targetModel": "example-model",
+    "features": ["variants", "hierarchical", "requirements", "input-safety", "guided-examples", "reference-examples", "visual-structure"]
+  },
+  "response": {
+    "prompt": "Synthetic test prompt — café ☕",
+    "sections": {"instruction": "Draft a launch", "context": "Warm", "input": "Brief", "output": "Prompt"},
+    "yaml": "instruction: Draft a launch\ncontext: Warm\n",
+    "variables": [{"name": "Tone", "value": "warm", "alternatives": ["warm", "bold"]}],
+    "applied": [{"name": "Role setting"}],
+    "targetStyle": {"tier": "multimodal"},
+    "score": {"value": 0.9, "note": "Synthetic fixture"},
+    "variants": [{"prompt": "Alternate synthetic prompt", "variables": []}],
+    "futureField": {"preserved": true}
+  },
+  "errors": {
+    "400": "invalid_request",
+    "401": "unauthorized",
+    "405": "method_not_allowed",
+    "429": "rate_limited",
+    "500": "service_unavailable",
+    "503": "service_unavailable"
+  }
+}
